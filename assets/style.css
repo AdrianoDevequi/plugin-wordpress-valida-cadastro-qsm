@@ -1,0 +1,20 @@
+/* Oculta as perguntas e a paginação inicialmente */
+.qsm-question-wrapper,
+.qsm-pagination {
+    display: none; /* Não use !important aqui para permitir que o JS mostre depois via .style.display = 'block' ou jQuery .show() */
+}
+
+/* Classe utilitária caso precise forçar */
+.qsm-hidden {
+    display: none !important;
+}
+
+.qsm-visible {
+    display: block !important;
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
